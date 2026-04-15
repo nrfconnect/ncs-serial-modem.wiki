@@ -9,12 +9,12 @@ Here are rough plans for upcoming releases:
 
 New features for v2.0.0 release:
 
-* Re-designed HTTP client: https://github.com/nrfconnect/ncs-serial-modem/pull/201
-* Re-designed TCP server functionality: https://github.com/nrfconnect/ncs-serial-modem/pull/196
-* nRF Cloud over CoAP (replaces MQTT): https://github.com/nrfconnect/ncs-serial-modem/pull/174
+* Re-designed HTTP client (Done in v2.0.0-previewX)
+* Re-designed TCP server functionality (Done in v2.0.0-previewX)
+* nRF Cloud over CoAP (replaces MQTT) (Done in v2.0.0-previewX)
 * nRF Provisioning
 * CoAP client
-* More standard and dynamic handling of CMUX channels with `AT+CMUX` and `AT+CGDATA`: https://github.com/nrfconnect/ncs-serial-modem/pull/133
+* More standard and dynamic handling of CMUX channels with `AT+CMUX` and `AT+CGDATA` (Done in v2.0.0-previewX)
 
 Other notes:
 
