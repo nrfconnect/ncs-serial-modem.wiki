@@ -3,7 +3,7 @@ This page contains some unofficial plans on what's coming up.
 
 Here are rough plans for upcoming releases:
 
-* v2.0.0-previewX: 30-Apr-2026
+* v2.0.0-preview2: 30-Apr-2026
 * v2.0.0: 18-Jun-2026
 * v1.x.x: not planned but made on a need basis
 
