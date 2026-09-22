@@ -12,7 +12,8 @@ New features for v2.0.0 release:
 * Re-designed TCP server functionality (Done in v2.0.0-preview1)
 * nRF Cloud over CoAP (replaces MQTT) (Done in v2.0.0-preview1)
 * nRF Provisioning (Done in v2.0.0-preview2)
-* Memfault Observability
+* Memfault Observability (Done in v2.0.0-preview3)
+* nRF Cloud FOTA (Will be in v2.0.0)
 * CoAP client (Done in v2.0.0-preview2)
 * More standard and dynamic handling of CMUX channels with `AT+CMUX` and `AT+CGDATA` (Done in v2.0.0-preview1)
 * Updatable bootloaders (Done in v2.0.0-preview2)
